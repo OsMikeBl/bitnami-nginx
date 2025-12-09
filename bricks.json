@@ -1,0 +1,9 @@
+{
+    "name": "mike_nginx_art",
+    "description": "Generated using Bricks CLI",
+    "version": "1.0.0+3cf7b3f9",
+    "native": {
+        "type": "helm",
+        "path": "."
+    }
+}
